@@ -12,6 +12,8 @@
 - Sound in DC build
 - Make `simulant build android` work
 - Shared index buffer across submeshes
+- Reduce MD2 memory usage
+- Add support for skeletal animation (.ms3d format)
 
 ## v3
 
@@ -19,6 +21,7 @@
 - Make `simulant build windows` work from Fedora - [#55](https://github.com/Kazade/simulant-engine/issues/55)
 - Render-to-texture working (with sample) - [#6](https://github.com/Kazade/simulant-engine/issues/6)
 - Support for controller screens (e.g. VMU)
+- AngelScript behaviours
 
 ## v4
 
