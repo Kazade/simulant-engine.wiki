@@ -2,7 +2,7 @@
 
 ## v0.1
 
-- Make `simulant build dreamcast` work
+- Make `simulant build dreamcast` work - [#109](https://github.com/Kazade/simulant-engine/issues/109)
 - Fonts working in DC build (libGL) - [#88](https://github.com/Kazade/simulant-engine/issues/88)
 - Hierarchical culling using `Geoms` [#102](https://github.com/Kazade/simulant-engine/issues/102)
 - Fix memory corruption in DC libGL fork (on buffer resize)
